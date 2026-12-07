@@ -65,6 +65,12 @@
       }
       if (result.ok !== true || !/^DRC-[0-9A-F]{8}$/.test(result.reference || '')) throw new Error('Unconfirmed receipt');
       received = true;
+      if (typeof window.gtag === 'function') {
+        try {
+          window.gtag('event', 'conversion', {'send_to': 'AW-18445302359/IStgCPfVoMcdENf0s9tE', 'value': 1.0, 'currency': 'USD', 'transaction_id': result.reference});
+          window.gtag('event', 'generate_lead', {'send_to': 'G-9TTEP46MCM', 'form_name': 'quote_request'});
+        } catch (_) {}
+      }
       if (result.notification === 'accepted') {
         show('success','Thank you! Your quote request has been received. Our team will reach out shortly. Reference: '+result.reference+'.','#166534');
         form.reset();

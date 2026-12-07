@@ -8,6 +8,12 @@
 
   gtag('config', 'AW-18445302359');
   gtag('config', 'G-9TTEP46MCM');
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href^="tel:"]');
+    if (!a) return;
+    gtag('event', 'conversion', {'send_to': 'AW-18445302359/rjO9CPTVoMcdENf0s9tE', 'value': 1.0, 'currency': 'USD'});
+    gtag('event', 'phone_click', {'send_to': 'G-9TTEP46MCM', 'link_url': a.href});
+  }, true);
 </script>
 <!-- Google Tag Manager -->
 <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
