@@ -27,3 +27,7 @@ main h2 a:hover,main h3 a:hover{color:var(--blue)}
 }
 .dp-sub{margin-top:48px;clear:both}
 .dp-sub>.container{padding-left:0;padding-right:0;max-width:none}
+
+/* Heading links on city and location pages keep the heading color */
+.mobile-location h2 a,.mobile-location h3 a,.mobile-location .location-reading h2 a,.mobile-location .location-reading h3 a{color:inherit !important;text-decoration:none !important}
+.mobile-location h2 a:hover,.mobile-location h3 a:hover{text-decoration:underline !important;text-underline-offset:4px}
