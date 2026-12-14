@@ -1,0 +1,33 @@
+/* Expanded main navigation (19 items) and shared styles for the section pages */
+@media(min-width:901px){
+  .site-header .nav{flex-wrap:wrap;row-gap:4px}
+  .site-header .main-nav{order:5 !important;flex:0 0 100%;justify-content:center;gap:6px 16px;padding:6px 0 2px;border-top:1px solid #e5e7eb;margin-top:4px}
+  .site-header .main-nav a{font-size:.8rem;white-space:nowrap}
+  .site-header .nav-right{margin-left:auto}
+}
+.main-nav a.active{font-weight:700}
+/* In-content links */
+main section a:not(.btn):not(.card):not(.area-link):not(.location-text-link):not(.gutter-service-link){text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
+.red-cta a:not(.btn){color:#fff}
+.page-hero a:not(.btn){color:#fff}
+/* Section pages */
+.dp-intro{max-width:820px;margin:0 0 28px}
+.dp-cards .card h3{margin-top:0}
+.dp-cards .card{text-align:left}
+.dp-more{margin-top:24px}
+.dp-note{padding:20px 24px;background:var(--light);border-left:4px solid var(--red);border-radius:var(--radius)}
+.dp-city-list{list-style:none;padding:0;margin:12px 0 32px;display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:10px 24px}
+.dp-city-list a{font-weight:500}
+.mobile-location .grid-2.dp-cards,.mobile-location .grid-3.dp-cards{margin-top:8px}
+main h2 a,main h3 a,main .badge a{color:inherit}
+main h2 a:hover,main h3 a:hover{color:var(--blue)}
+@media(max-width:900px){
+  .main-nav{flex-wrap:nowrap !important;max-height:calc(100vh - 170px);overflow-y:auto;-webkit-overflow-scrolling:touch}
+  .main-nav a{white-space:normal}
+}
+.dp-sub{margin-top:48px;clear:both}
+.dp-sub>.container{padding-left:0;padding-right:0;max-width:none}
+
+/* Heading links on city and location pages keep the heading color */
+.mobile-location h2 a,.mobile-location h3 a,.mobile-location .location-reading h2 a,.mobile-location .location-reading h3 a{color:inherit !important;text-decoration:none !important}
+.mobile-location h2 a:hover,.mobile-location h3 a:hover{text-decoration:underline !important;text-underline-offset:4px}
