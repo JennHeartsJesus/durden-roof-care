@@ -663,3 +663,9 @@ section .container .team-grid-eight {
     overflow-wrap:anywhere;
   }
 }
+
+/* Instant Estimator buttons: blue with white text */
+.nav-right .btn-estimator{background:var(--blue);color:#fff;border:2px solid var(--blue);padding:11px 24px;font-size:.88rem;white-space:nowrap}
+.nav-right .btn-estimator:hover{background:var(--blue-dark);border-color:var(--blue-dark);color:#fff}
+.main-nav a.nav-estimator{display:none}
+@media(max-width:900px){.site-header .main-nav a.nav-estimator{display:block;background:var(--blue);color:#fff;text-align:center;font-weight:700}}
