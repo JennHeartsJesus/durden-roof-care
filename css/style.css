@@ -680,3 +680,11 @@ section .container .team-grid-eight {
 
 /* Linked labels on red pills stay white */
 .badge a,.badge a:hover,.badge a:visited{color:#fff}
+
+/* Link button rows and jump targets */
+.link-buttons{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:18px}
+.link-buttons .btn{white-space:normal;text-align:center}
+#roofing-materials,#warranties,#our-team,#careers{scroll-margin-top:220px}
+/* Project photos moved from the gallery */
+.material-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),340px));justify-content:center;gap:24px;margin-top:24px}
+.material-item img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:12px;margin-bottom:12px}

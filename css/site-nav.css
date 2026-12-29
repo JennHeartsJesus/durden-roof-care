@@ -31,3 +31,21 @@ main h2 a:hover,main h3 a:hover{color:var(--blue)}
 /* Heading links on city and location pages keep the heading color */
 .mobile-location h2 a,.mobile-location h3 a,.mobile-location .location-reading h2 a,.mobile-location .location-reading h3 a{color:inherit !important;text-decoration:none !important}
 .mobile-location h2 a:hover,.mobile-location h3 a:hover{text-decoration:underline !important;text-underline-offset:4px}
+
+/* Roofing types grouped under Services */
+.nav-group{position:relative;display:flex;align-items:center}
+.nav-group>a::after{content:" \25BE"}
+.nav-group:has(.nav-sub a.active)>a{color:var(--blue);font-weight:700}
+.nav-sub{display:flex;flex-direction:column}
+@media(min-width:901px){
+  .nav-sub{position:absolute;top:100%;left:-14px;z-index:60;min-width:200px;padding:8px 0;background:#fff;border:1px solid #e5e7eb;border-radius:10px;box-shadow:0 10px 26px rgba(0,0,0,.12);visibility:hidden;opacity:0}
+  .nav-group:hover .nav-sub,.nav-group:focus-within .nav-sub{visibility:visible;opacity:1}
+  .site-header .main-nav .nav-sub a{padding:8px 16px;font-size:.85rem}
+  .site-header .main-nav .nav-sub a:hover{background:#f4f7fb}
+}
+@media(max-width:900px){
+  .nav-group{display:block;flex:0 0 auto}
+  .nav-group>a{display:block}
+  .nav-group>a::after{content:""}
+  .main-nav .nav-sub a{padding-left:28px}
+}
