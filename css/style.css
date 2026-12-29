@@ -669,3 +669,14 @@ section .container .team-grid-eight {
 .nav-right .btn-estimator:hover{background:var(--blue-dark);border-color:var(--blue-dark);color:#fff}
 .main-nav a.nav-estimator{display:none}
 @media(max-width:900px){.site-header .main-nav a.nav-estimator{display:block;background:var(--blue);color:#fff;text-align:center;font-weight:700}}
+
+/* Mobile header: Instant Estimator beside Complimentary Quote */
+@media(max-width:900px){
+  .site-header .nav{flex-wrap:wrap}
+  .site-header .nav .nav-right{display:flex !important;order:10 !important;flex:0 0 100%;grid-column:1/-1;width:100%;justify-content:center;gap:8px;margin:0}
+  .site-header .nav-right .btn-phone{display:none !important}
+  .site-header .nav-right .btn-estimator,.site-header .nav-right .btn-blue{flex:1 1 0;display:flex;align-items:center;justify-content:center;text-align:center;line-height:1.25;white-space:normal !important;padding:9px 8px !important;font-size:.74rem !important}
+}
+
+/* Linked labels on red pills stay white */
+.badge a,.badge a:hover,.badge a:visited{color:#fff}
